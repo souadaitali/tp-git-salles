@@ -1,1 +1,1 @@
-votre reservation est confermee par defaut.
+votre reservation est confermee par e-mail .
