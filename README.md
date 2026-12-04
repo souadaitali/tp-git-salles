@@ -1,2 +1,2 @@
-# Resevation de salles 
-Une reservation peut etre annulee per un utilisateur .
+# Reservation de salles
+Une reservation peut etre annulee par un utilisateur.
